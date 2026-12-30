@@ -19,25 +19,6 @@ Incluye los documentos técnicos que describen y justifican el proyecto:
 
 - `Calculos_ICT.xlsx`: libro Excel que contiene los cálculos empleados en el diseño de la ICT, incluyendo hipótesis, parámetros de entrada, procedimientos de cálculo y resultados.
 
-## Estructura del repositorio
-
-```text
-ICT-Design/
-│
-├── README.md
-│
-├── documentation/
-│   ├── Memoria_Tecnica_ICT.pdf
-│   └── Tablas_ICT/
-│
-├── calculations/
-│   └── Calculos_ICT.xlsx
-│
-└── LICENSE
-```
-
-La documentación técnica se agrupa en `documentation/`, mientras que los archivos de cálculo y dimensionamiento se encuentran en `calculations/`. El archivo `README.md` proporciona una descripción general del proyecto y `LICENSE` establece las condiciones de uso y distribución del contenido.
-
 ## Alcance
 
 El proyecto se publica con fines técnicos, académicos y de documentación de ingeniería. Los resultados deben interpretarse teniendo en cuenta las hipótesis y condiciones particulares recogidas en la documentación.
@@ -45,5 +26,5 @@ El proyecto se publica con fines técnicos, académicos y de documentación de i
 ## Autoría
 
 **Coautores:**
-- Autor del repositorio.
+- Miguel Hernández Martínez.
 - Hugo Alcalá Garcés.
